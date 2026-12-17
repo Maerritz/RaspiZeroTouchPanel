@@ -2,12 +2,20 @@
   "home_assistant_url": "http://homeassistant.local:8123",
   "access_token": "YOUR_LONG_LIVED_ACCESS_TOKEN",
   "room_name": "Wohnzimmer",
-  "climate_entity_id": "climate.wohnzimmer",
-  "light_entity_id": "light.wohnzimmer",
+  "domains": [
+    "climate",
+    "cover",
+    "light",
+    "switch"
+  ],
   "framebuffer": "/dev/fb1",
   "touch_device": "/dev/input/event0",
-  "touch_swap_xy": false,
-  "touch_flip_x": false,
+  "touch_swap_xy": true,
+  "touch_flip_x": true,
   "touch_flip_y": false,
+  "touch_x_min": 465,
+  "touch_x_max": 3507,
+  "touch_y_min": 454,
+  "touch_y_max": 3605,
   "refresh_interval": 10
 }

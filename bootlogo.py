@@ -60,7 +60,7 @@ def draw_ha_logo(surface, cx, cy, size):
 
 def show_bootlogo(fb_path="/dev/fb1", duration=5.0):
     os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
-    pygame.init()
+    pygame.font.init()
     screen = pygame.Surface((WIDTH, HEIGHT))
     font_title = pygame.font.SysFont("dejavusans", 26, bold=True)
     font_sub = pygame.font.SysFont("dejavusans", 16)
